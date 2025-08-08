@@ -1,0 +1,2 @@
+# Satoshinakamoto
+Người sáng lập 
